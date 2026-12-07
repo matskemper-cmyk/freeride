@@ -2,19 +2,28 @@
 
 Ein 3D-Motocross-Spiel, das direkt im Browser läuft (three.js). Einfach `index.html` öffnen.
 
-## Strecken
-- **Big Jumps:** zwei Reihen mit riesigen Sprüngen (5 bis 14 m hoch), verbunden durch große überhöhte Ballon-Kurven
-- **Supercross:** Stadion-Strecke im Stil von Indianapolis mit engen Anliegern, Triples, Rhythmus-Sektion, Whoops und Rundenzeit
-- **Deine Strecke:** eigenes Gelände, gebaut in Blender
+## Die Strecke
+- Eine 4,9 km lange Runde durch hügelige Landschaft
+- 11 riesige Sprünge (5 bis 14 m hoch, Lücken von 83 bis 105 m), alle auf Vollgas abgestimmt
+- Die zwei größten Sprünge haben Holz-Kicker
+- Überhöhte Kurven zwischen den Sprüngen und große Steilkurven an den Enden
+- Rundenzeit mit Bestzeit
+
+## Das Motorrad
+- Bis etwa 130 km/h, 6 Gänge, Motorsound
+- Federung mit Gabel und Dämpfer: drücken und an der Kante loslassen = höher springen
+- Whip ohne Winkelgrenze bis zum Flat Spin, „Steezy Whip“-Wertung
+- Lenker und Hüfte des Fahrers bewegen sich mit eigener Trägheit
+- Verfolger- oder Ego-Perspektive
 
 ## Steuerung (Tastatur)
 | Taste | Funktion |
 |---|---|
 | W | Gas |
 | S | Bremse |
-| A / D | Lenken, in der Luft Whip (ohne Winkelgrenze) |
+| A / D | Lenken, in der Luft Whip |
 | ↑ / ↓ | nach vorn / hinten lehnen (Wheelie, Flips) |
-| Leertaste | Federung drücken (loslassen an der Kante = höher springen) |
+| Leertaste | Federung drücken |
 | Q / E | nur Gabel / nur Dämpfer drücken |
 | C | Ego-Perspektive an/aus |
 | R | zurück zum Start |
@@ -22,5 +31,5 @@ Ein 3D-Motocross-Spiel, das direkt im Browser läuft (three.js). Einfach `index.
 Auf Handy und iPad gibt es eine Touch-Steuerung mit Joystick und Tasten (im Menü umschaltbar).
 
 ## Online spielen (GitHub Pages)
+GitHub Pages funktioniert mit einem kostenlosen Konto nur bei öffentlichen Repositories.
 Repository → **Settings** → **Pages** → bei „Branch“ `main` und `/ (root)` wählen → **Save**.
-Nach ein bis zwei Minuten läuft das Spiel unter `https://DEIN-NAME.github.io/REPO-NAME/`.
