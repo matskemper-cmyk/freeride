@@ -8,6 +8,8 @@ Ein 3D-Motocross-Spiel, das direkt im Browser läuft (three.js). Einfach `index.
 - Die zwei größten Sprünge haben Holz-Kicker
 - Überhöhte Kurven zwischen den Sprüngen und große Steilkurven an den Enden
 - Rundenzeit mit Bestzeit
+- Löcher und Bremswellen auf der Fahrbahn, Tannenwald im Hintergrund
+- Grafik im Menü umschaltbar: Normal, Retro leicht, Retro stark
 
 ## Das Motorrad
 - Bis etwa 130 km/h, 6 Gänge, Motorsound
